@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.vscode/
+# Note : on garde db.sqlite3 pour que la prof puisse voir tes tests !
